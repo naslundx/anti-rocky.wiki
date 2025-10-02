@@ -1,0 +1,11 @@
+The process is divided in 3 phases. There is a Local Judging, a Global Judging, and finally an Executive Judging phase.
+ 
+The Local Judging will happen in the week after the event. Our Local Judges will rank the submitted projects (remember to submit your project!) and the top 1-3 from our Local Event will move forward to the global stage. The teams that created these projects are called the Global Nominees.
+Then Global Judging will take place, where all Global Nominees will be reviewed by a team of expert judges from NASA and the 2025 Space Agency Partners. The selected top teams will move on to Executive Judging and will be known as the Global Finalists.
+The Global Finalists will be reviewed by Space Agency leaders. The team or individual that created the winning submission for the 10 award categories will be known as the "Global Winners." Global Winners will be announced via NASA Space Apps social media and online on December 18. Global Winners will receive an invitation to the Winners Celebration for an award presentation.
+ 
+Remember that only 10 teams get to this point out of literally thousands in the world, which means that not being one of the Finalists or Winners does not mean you did not have a great idea or produce a great project!
+Find more info on the Judging process and the award categories at this link [https://www.spaceappschallenge.org/resources/judging-awards-guide/](https://www.spaceappschallenge.org/resources/judging-awards-guide/) (content available on October 3).
+ 
+Let's focus back on our Local Event. The team presentations are scheduled to start on Sunday at 13:00.
+To reflect the same format as the submissions for the Global Nominees, each team will either show a 30-seconds video (shown twice) or a 7-slides presentation (title slide included, strict 5-minutes time limit) highlighting their project. After each video/presentation the Local Judges will have 5 minutes for Q&A. Use their feedback to improve your video/presentation and better showcase your project for the Global & Executive Judges!
