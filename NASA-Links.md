@@ -1,3 +1,5 @@
+[Gothenburg Schedule](https://www.spaceappschallenge.org/2025/local-events/gothenburg/?tab=schedule)
+
 [Gothenburg Local Event](https://www.spaceappschallenge.org/2025/local-events/gothenburg/)
 
 [Virtual Bootcamp](https://www.spaceappschallenge.org/resources/virtual-bootcamp/)
