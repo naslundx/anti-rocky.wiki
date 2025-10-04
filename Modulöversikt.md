@@ -1,4 +1,8 @@
 # Projektgemensamt 
+<img width="371" height="531" alt="Anti-rocky-System overview drawio" src="https://github.com/user-attachments/assets/cd679939-d575-476a-b4bf-a64f0c7f2739" />
+
+<img width="1341" height="1130" alt="Anti-rocky-Suitability drawio" src="https://github.com/user-attachments/assets/a02bf26b-773c-4e6f-a3fe-4097905b80e9" />
+
 
 ## Behov 
 
