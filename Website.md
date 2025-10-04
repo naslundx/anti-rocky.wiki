@@ -1,0 +1,1 @@
+The interface can be accessed [here](http://www.defending.earth/).
