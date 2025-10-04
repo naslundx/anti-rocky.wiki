@@ -22,13 +22,20 @@ NASA NEO Surveyor (2027)
 ESA NEOMIR (30-talet)  
 
 # Åtgärder i rymden (>40Mm)
-
+Booster rockets  
+Laser  
+Kinetic impactor  
+Tungsten projectiles (?)  
+Tungsten projectiles + nuclear payload
 
 ## Behov 
 
 ## Resurser 
 
 # Åtgärder nära jorden (~40Mm)
+Booster rockets  
+Kinetic impactor  
+Laser  
 
 ## Behov 
 
