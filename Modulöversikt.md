@@ -55,6 +55,10 @@ Laser
 
 [Earth Impact Effects Program](https://impact.ese.ic.ac.uk/ImpactEarth/ImpactEffects/), kräver att man ställer in ett visst avstånd för att få ut data.
 
+Glasstone & Dolan (1977)
+
+Holsapple & Schmidt (1982)
+
 # Presentationsunderlag 
 
 ## Behov 
