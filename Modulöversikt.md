@@ -21,13 +21,14 @@ Vera Rubin Observatory (start 2026, ska kunna upptäcka alla objekt >140m)
 NASA NEO Surveyor (2027)
 ESA NEOMIR (30-talet)
 
-# Åtgärder i rymden 
+# Åtgärder i rymden (>40Mm)
+
 
 ## Behov 
 
 ## Resurser 
 
-# Åtgärder nära jorden 
+# Åtgärder nära jorden (~40Mm)
 
 ## Behov 
 
